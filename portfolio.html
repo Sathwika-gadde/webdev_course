@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 10px 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+        }
+        nav {
+            text-align: center;
+            background-color: #444;
+            padding: 10px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+        section {
+            padding: 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+        section h2 {
+            color: #333;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .container div {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            padding: 20px;
+            margin: 10px;
+            flex-basis: 30%;
+        }
+        footer {
+            text-align: center;
+            padding: 10px 0;
+            background-color: #333;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to My Portfolio</h1>
+    </header>
+
+    <nav>
+        <a href="#about">About Me</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Hi, I'm [Your Name], a web developer passionate about creating amazing websites and web applications. 
+           I specialize in HTML, CSS, and JavaScript.</p>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="container">
+            <div>
+                <h3>Project 1</h3>
+                <p>Description of your first project goes here. It could be a web app, a blog, or anything you've built.</p>
+            </div>
+            <div>
+                <h3>Project 2</h3>
+                <p>Description of your second project goes here. Explain the tools or technology used for the project.</p>
+            </div>
+            <div>
+                <h3>Project 3</h3>
+                <p>Description of your third project goes here. Add details on the challenges faced and how you overcame them.</p>
+            </div>
+        </div>
+    </section>
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: [Your Email]</p>
+        <p>Phone: [Your Phone]</p>
+    </section>
+
+    <footer>
+        <p>© 2024 My Portfolio | Designed by [Your Name]</p>
+    </footer>
+
+</html>
